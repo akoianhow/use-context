@@ -1,0 +1,13 @@
+import { useContext } from "react";
+import { UserContext } from "./ComponentA";
+
+export default function ComponentD() {
+  const user = useContext(UserContext);
+  return (
+    <>
+      <div className="component-d">
+        <p>Component D: {user}</p>
+      </div>
+    </>
+  );
+}
